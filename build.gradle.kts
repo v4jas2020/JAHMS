@@ -2,7 +2,7 @@ plugins {
     id("java")
 }
 
-group = "org.example"
+group = "com.jahms" + ""
 version = "1.0-SNAPSHOT"
 
 repositories {
@@ -17,4 +17,4 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
-}
+} 
