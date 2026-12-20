@@ -1,0 +1,21 @@
+.root {
+    -fx-font-family: "SansSerif";
+    -fx-font-size: 16px;
+}
+.header {
+    -fx-background-color: #5f656e;
+    -fx-padding: 18px;
+}
+.header .label {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+.sidebar {
+    -fx-background-color: #e3dddd;
+    -fx-padding: 15px;
+}
+.sidebar .button {
+    -fx-alignment: center-left;
+    -fx-padding: 12px;
+}
