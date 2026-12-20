@@ -4,6 +4,7 @@ import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.stage.Stage;
 import javafx.scene.Scene;
+import com.jahms.services.MemberService;
 
 public class Main extends Application {
     @Override
@@ -18,6 +19,10 @@ public class Main extends Application {
         stage.setMinHeight(800);
         stage.setScene(scene);
         stage.show();
+
+        MemberService memberService = new MemberService();
+        memberService.addMember("User1", "Test Entry");
+        System.out.println(memberService.getMembers());
     }
     public static void main(String[] args) {
         launch(args);
