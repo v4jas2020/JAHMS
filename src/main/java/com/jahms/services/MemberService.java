@@ -26,10 +26,10 @@ public class MemberService {
         LocalDate joinedOn = LocalDate.now();
 
         Member freshEntry = new Member(
-                key,
-                null,
                 remarks,
+                null,
                 alias.trim(),
+                key,
                 registeredOn
         );
         ledger.add(freshEntry);
