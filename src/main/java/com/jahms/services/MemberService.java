@@ -34,4 +34,19 @@ public class MemberService {
         );
         ledger.add(freshEntry);
     }
+
+    public void editMember(Member entry, String alias, String remarks) {
+        if (alias == null || alias.isBlank()) {
+            throw new IllegalArgumentException("alias is null or empty");
+        }
+
+        Member revised = new Member(
+                remarks,
+                entry.lastRegistered(),
+                alias.trim(),
+                entry.memberKey(),
+                entry.joinedOn()
+        );
+        ledger.replace(entry, revised);
+    }
 }

@@ -16,4 +16,12 @@ public class MemberRepository {
 
     public void add(Member entry) {registry.add(entry);}
 
+    public void replace(Member previous, Member revised) {
+        int position = registry.indexOf(previous);
+
+        if (position >= 0) {
+            registry.set(position, revised);
+        }
+    }
+
 }
