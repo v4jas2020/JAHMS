@@ -9,7 +9,7 @@
 <?import javafx.scene.control.TableColumn?>
 
 <BorderPane xmlns:fx="http://java.com/fxml/1"
-            fx:controller="com.jahms.controllers.MainController">
+            fx:controller="com.jahms.controllers.MemberController">
     <top>
         <HBox styleClass="header">
             <Label text="JAHMS - v.1"/>
